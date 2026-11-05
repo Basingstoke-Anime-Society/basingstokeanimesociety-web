@@ -197,17 +197,19 @@ events = events.map((event) => {
     ...event,
   };
 
-  let venue = "";
-  switch(event.class) {
-    case 'social':
-      venue = options.online ? 'Discord' : 'The White Hart';
-      break;
-    case 'skip':
-      skipDates[event.shortDate] = true;
-      break;
-    default:
-      venue = "";
-      break;
+  let venue = event.venue;
+  if (venue === undefined || venue === null || venue == "") {
+    switch(event.class) {
+      case 'social':
+        venue = options.online ? 'Discord' : 'The White Hart';
+        break;
+      case 'skip':
+        skipDates[event.shortDate] = true;
+        break;
+      default:
+        venue = "";
+        break;
+    }
   }
   return {
     ...event,

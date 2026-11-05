@@ -6,6 +6,7 @@ const venueAddress = {
   '': '',
   'The White Hart': 'London Road, Basingstoke RG21 4AE',
   'The Tea Bar': '9 London Rd, Basingstoke RG21 7NT',
+  'Willows Cafe': '37 Church St, Basingstoke RG21 7QQ',
 };
 
 const MONDAY = 1;
