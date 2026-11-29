@@ -598,6 +598,11 @@ events:
     class: social
     venue: The Tavern
     time: 6pm
+  - name: Crafternoon
+    date: 2026-12-12
+    class: social
+    venue: Willows Cafe
+    time: 12pm
   - name: Board Games
     date: 2026-12-10
     class: social
