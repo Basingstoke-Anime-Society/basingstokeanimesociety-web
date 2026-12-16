@@ -629,6 +629,17 @@ events:
     date: 2026-12-29
     class: skip
 
+  - name: "Tokyo Godfathers"
+    date: 2026-12-29
+    movie: true
+    class: cinema
+    time: 7pm
+    picture: tokyo-godfathers
+    venue: "Discord"
+    rating: 15
+    prename: "Christmas Stream"
+    screenname: "Tokyo Godfathers"
+
   # 2027
 
   - name: Board Games
@@ -648,6 +659,11 @@ events:
     class: social
     venue: The Tavern
     time: 6pm
+
+  - name: "The Apothecary Diaries: The Late Lady's Treasure"
+    date: 2027-03-26
+    class: cinema
+    prename: "Cinema"
 
   - name: Board Games
     date: 2027-04-08
